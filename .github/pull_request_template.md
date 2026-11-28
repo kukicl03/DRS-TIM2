@@ -9,8 +9,8 @@ Closes #
 <!-- Main changes, grouped by area. Delete areas that don't apply. -->
 
 - **Engine (Flask):** <!-- REST endpoints, WebSocket events, permissions -->
-- **Client (React + Vite / Angular):**
-- **Database (PostgreSQL/MySQL, SQLAlchemy):** <!-- new tables/columns; migration included? -->
+- **Client (React + Vite):**
+- **Database (PostgreSQL, SQLAlchemy):** <!-- new tables/columns; migration included? -->
 - **Redis:** <!-- new keys: name pattern, TTL, invalidation trigger -->
 - **Workers / processes:** <!-- email, PDF report, severe-weather check -->
 - **Docker:** <!-- Dockerfile / docker-compose changes -->
